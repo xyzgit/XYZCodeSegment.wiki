@@ -1,0 +1,1 @@
+[Setting your username in Git](https://help.github.com/articles/setting-your-username-in-git/)
