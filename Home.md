@@ -7,4 +7,5 @@ Welcome to the XYZCodeSegment wiki!
 [Enable Multidex for Apps with Over 64K Methods](https://developer.android.com/studio/build/multidex.html#keep)
 
 [Javascript-SDK-设计指南](https://www.jianshu.com/p/47d29692524b)
+
 [javascript-sdk-design](http://hueitan.github.io/javascript-sdk-design/)
