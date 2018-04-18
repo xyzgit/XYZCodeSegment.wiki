@@ -9,3 +9,5 @@ Welcome to the XYZCodeSegment wiki!
 [Javascript-SDK-设计指南](https://www.jianshu.com/p/47d29692524b)
 
 [javascript-sdk-design](http://hueitan.github.io/javascript-sdk-design/)
+
+[SDK Build Tools Release Notes](https://developer.android.com/studio/releases/build-tools.html#notes)
