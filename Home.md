@@ -11,3 +11,5 @@ Welcome to the XYZCodeSegment wiki!
 [javascript-sdk-design](http://hueitan.github.io/javascript-sdk-design/)
 
 [SDK Build Tools Release Notes](https://developer.android.com/studio/releases/build-tools.html#notes)
+
+[Support Library Packages](https://developer.android.com/topic/libraries/support-library/packages.html)
