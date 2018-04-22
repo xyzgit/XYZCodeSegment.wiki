@@ -28,7 +28,7 @@
    
    `source 'your-specs-git-url(specs.git)'`
 
-   `pod your-cocoa-name``
+   `pod your-cocoa-name`
 
 
 主要流程参考了_还是不懂的文章，地址为：[http://www.cnblogs.com/dokaygang128/p/5031223.html](http://www.cnblogs.com/dokaygang128/p/5031223.html)
